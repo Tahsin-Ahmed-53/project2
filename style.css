@@ -3,3 +3,18 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+body {
+    background-color: #7ADFFF;
+    min-height: 100vh;
+}
+
+.container {
+    width: 1200px ;
+    min-height : 800px;
+    background-color: red;
+
+    margin: 72px auto;
+    
+} 
+
