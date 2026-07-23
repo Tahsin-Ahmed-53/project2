@@ -7,7 +7,7 @@
 body {
     background-color: #7ADFFF;
     min-height: 100vh;
-    /* padding-inline: 16px; */
+    padding-inline: 16px;
 }
 
 .container {
@@ -39,9 +39,9 @@ body {
 
 @media screen and (min-width: 768px) {
 
-    /* body {
+    body {
         padding-inline: 60px;
-    } */
+    }
     .grid {
         grid-template-columns: repeat(2, 1fr);
 
@@ -54,9 +54,9 @@ body {
 ========================= */
 
 @media screen and (min-width: 1200px) {
-    /* body {
+    body {
         padding-inline: none;
-    } */
+    }
     .grid {
         grid-template-columns: repeat(4, 1fr);
 
