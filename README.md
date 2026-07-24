@@ -18,7 +18,7 @@ Build a fully responsive grid layout by converting a Figma design into a real we
 
 ## 🌐 Live Demo
 
-https://username.github.io/reponame/
+https://tahsin-ahmed-53.github.io/project2/
 
 ---
 
